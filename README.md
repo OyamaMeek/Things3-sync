@@ -1,7 +1,7 @@
 <!-- generated-by: happatools-things3; do not edit -->
 # Things3 任务概览
 
-未完成 **12** · 已完成 **144** · 已取消 **30**
+未完成 **11** · 已完成 **145** · 已取消 **30**
 
 [今天](Today.md) · [即将到来](Upcoming.md) · [收件箱](Inbox.md) · [随时](Anytime.md)
 
@@ -14,10 +14,9 @@
 - [ ] [NodeSub](Areas/Happa-TrFqK12QuRP3kDTQS3DMWF/tasks.md)
 - [ ] [vless+grcp+cdn](Areas/Happa-TrFqK12QuRP3kDTQS3DMWF/tasks.md)
 
-### 领域：Hziee（3）
+### 领域：Hziee（2）
 
 - [ ] [Pyhton题库](Areas/Hziee-WMwRGTSeeLSERyfdpvBHcu/tasks.md)
-- [ ] [HappaNotes](Areas/Hziee-WMwRGTSeeLSERyfdpvBHcu/tasks.md)
 - [ ] [ACM](Areas/Hziee-WMwRGTSeeLSERyfdpvBHcu/tasks.md)
 
 ### 领域：dev（4）
@@ -37,8 +36,9 @@
 
 最近完成的 20 项任务，按完成时间从新到旧排列。
 
+- [x] [HappaNotes](Areas/Hziee-WMwRGTSeeLSERyfdpvBHcu/%E5%B7%B2%E5%AE%8C%E6%88%90.md) · 完成于 2026-12-06 17:37:26 · Hziee
+- [x] [Python作业](Areas/Hziee-WMwRGTSeeLSERyfdpvBHcu/%E5%B7%B2%E5%AE%8C%E6%88%90.md) · 完成于 2026-12-06 17:37:22 · Hziee
 - [x] [思政题库](Areas/Hziee-WMwRGTSeeLSERyfdpvBHcu/%E5%B7%B2%E5%AE%8C%E6%88%90.md) · 完成于 2026-12-03 09:32:11 · Hziee
-- [x] [Python作业](Areas/Hziee-WMwRGTSeeLSERyfdpvBHcu/%E5%B7%B2%E5%AE%8C%E6%88%90.md) · 完成于 2026-12-02 21:56:40 · Hziee
 - [x] [OVH](Areas/Happa-TrFqK12QuRP3kDTQS3DMWF/%E5%B7%B2%E5%AE%8C%E6%88%90.md) · 完成于 2026-12-02 21:55:56 · Happa
 - [x] [线代：P79.  10(1,3);12； P79-80.   14(3);15(3);17;18](Areas/Hziee-WMwRGTSeeLSERyfdpvBHcu/%E5%B7%B2%E5%AE%8C%E6%88%90.md) · 完成于 2026-12-01 16:06:11 · Hziee
 - [x] [智慧树知到](Areas/Hziee-WMwRGTSeeLSERyfdpvBHcu/%E5%B7%B2%E5%AE%8C%E6%88%90.md) · 完成于 2026-11-30 23:15:51 · Hziee
@@ -56,4 +56,3 @@
 - [x] [线代:53页：13，14（2），15（1），16，17，18。](Areas/Hziee-WMwRGTSeeLSERyfdpvBHcu/%E5%B7%B2%E5%AE%8C%E6%88%90.md) · 完成于 2026-11-17 17:15:38 · Hziee
 - [x] [Komari探针](Areas/Happa-TrFqK12QuRP3kDTQS3DMWF/%E5%B7%B2%E5%AE%8C%E6%88%90.md) · 完成于 2026-11-17 12:38:30 · Happa
 - [x] [C语言作业](Areas/Hziee-WMwRGTSeeLSERyfdpvBHcu/%E5%B7%B2%E5%AE%8C%E6%88%90.md) · 完成于 2026-11-15 23:24:50 · Hziee
-- [x] [delayOTA](Areas/%E6%97%A5%E5%B8%B8-G9UJrWkkanR19c8tvokpza/%E5%B7%B2%E5%AE%8C%E6%88%90.md) · 完成于 2026-11-13 10:04:52 · 日常

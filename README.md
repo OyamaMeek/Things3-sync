@@ -1,7 +1,7 @@
 <!-- generated-by: happatools-things3; do not edit -->
 # Things3 任务概览
 
-未完成 **12** · 已完成 **145** · 已取消 **30**
+未完成 **11** · 已完成 **146** · 已取消 **30**
 
 [今天](Today.md) · [即将到来](Upcoming.md) · [收件箱](Inbox.md) · [随时](Anytime.md)
 
@@ -14,9 +14,8 @@
 - [ ] [NodeSub](Areas/Happa-TrFqK12QuRP3kDTQS3DMWF/tasks.md)
 - [ ] [vless+grcp+cdn](Areas/Happa-TrFqK12QuRP3kDTQS3DMWF/tasks.md)
 
-### 领域：Hziee（3）
+### 领域：Hziee（2）
 
-- [ ] [线代：P109：2，3（1），4，11，13（2），14（2）](Areas/Hziee-WMwRGTSeeLSERyfdpvBHcu/tasks.md)
 - [ ] [Pyhton题库](Areas/Hziee-WMwRGTSeeLSERyfdpvBHcu/tasks.md)
 - [ ] [ACM](Areas/Hziee-WMwRGTSeeLSERyfdpvBHcu/tasks.md)
 
@@ -37,6 +36,7 @@
 
 最近完成的 20 项任务，按完成时间从新到旧排列。
 
+- [x] [线代：P109：2，3（1），4，11，13（2），14（2）](Areas/Hziee-WMwRGTSeeLSERyfdpvBHcu/%E5%B7%B2%E5%AE%8C%E6%88%90.md) · 完成于 2026-12-07 23:59:29 · Hziee
 - [x] [HappaNotes](Areas/Hziee-WMwRGTSeeLSERyfdpvBHcu/%E5%B7%B2%E5%AE%8C%E6%88%90.md) · 完成于 2026-12-06 17:37:26 · Hziee
 - [x] [Python作业](Areas/Hziee-WMwRGTSeeLSERyfdpvBHcu/%E5%B7%B2%E5%AE%8C%E6%88%90.md) · 完成于 2026-12-06 17:37:22 · Hziee
 - [x] [思政题库](Areas/Hziee-WMwRGTSeeLSERyfdpvBHcu/%E5%B7%B2%E5%AE%8C%E6%88%90.md) · 完成于 2026-12-03 09:32:11 · Hziee
@@ -56,4 +56,3 @@
 - [x] [C语言](Areas/Hziee-WMwRGTSeeLSERyfdpvBHcu/%E5%B7%B2%E5%AE%8C%E6%88%90.md) · 完成于 2026-11-17 23:50:43 · Hziee
 - [x] [线代:53页：13，14（2），15（1），16，17，18。](Areas/Hziee-WMwRGTSeeLSERyfdpvBHcu/%E5%B7%B2%E5%AE%8C%E6%88%90.md) · 完成于 2026-11-17 17:15:38 · Hziee
 - [x] [Komari探针](Areas/Happa-TrFqK12QuRP3kDTQS3DMWF/%E5%B7%B2%E5%AE%8C%E6%88%90.md) · 完成于 2026-11-17 12:38:30 · Happa
-- [x] [C语言作业](Areas/Hziee-WMwRGTSeeLSERyfdpvBHcu/%E5%B7%B2%E5%AE%8C%E6%88%90.md) · 完成于 2026-11-15 23:24:50 · Hziee

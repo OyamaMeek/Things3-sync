@@ -1,7 +1,7 @@
 <!-- generated-by: happatools-things3; do not edit -->
 # Things3 任务概览
 
-未完成 **11** · 已完成 **152** · 已取消 **30**
+未完成 **16** · 已完成 **152** · 已取消 **30**
 
 [今天](Today.md) · [即将到来](Upcoming.md) · [收件箱](Inbox.md) · [随时](Anytime.md)
 
@@ -13,10 +13,15 @@
 
 - [ ] [vless+grcp+cdn](Areas/Happa-TrFqK12QuRP3kDTQS3DMWF/tasks.md)
 
-### 领域：Hziee（4）
+### 领域：Hziee（9）
 
+- [ ] [Python大作业](Areas/Hziee-WMwRGTSeeLSERyfdpvBHcu/tasks.md)
+- [ ] [Html大作业](Areas/Hziee-WMwRGTSeeLSERyfdpvBHcu/tasks.md)
+- [ ] [小论文1500字](Areas/Hziee-WMwRGTSeeLSERyfdpvBHcu/tasks.md)
 - [ ] [线代:12月13日作业：P111：23；24；25（2）；31（1）；32；33；36.](Areas/Hziee-WMwRGTSeeLSERyfdpvBHcu/tasks.md)
 - [ ] [数分:3.3A 10（2，4）B全部另练习:7，9全部](Areas/Hziee-WMwRGTSeeLSERyfdpvBHcu/tasks.md)
+- [ ] [思政题库1300](Areas/Hziee-WMwRGTSeeLSERyfdpvBHcu/tasks.md)
+- [ ] [C语言两套卷](Areas/Hziee-WMwRGTSeeLSERyfdpvBHcu/tasks.md)
 - [ ] [Pyhton题库](Areas/Hziee-WMwRGTSeeLSERyfdpvBHcu/tasks.md)
 - [ ] [ACM](Areas/Hziee-WMwRGTSeeLSERyfdpvBHcu/tasks.md)
 

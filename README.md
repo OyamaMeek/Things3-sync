@@ -1,7 +1,7 @@
 <!-- generated-by: happatools-things3; do not edit -->
 # Things3 任务概览
 
-未完成 **13** · 已完成 **147** · 已取消 **30**
+未完成 **11** · 已完成 **152** · 已取消 **30**
 
 [今天](Today.md) · [即将到来](Upcoming.md) · [收件箱](Inbox.md) · [随时](Anytime.md)
 
@@ -9,15 +9,14 @@
 
 ## 未完成任务
 
-### 领域：Happa（3）
+### 领域：Happa（1）
 
-- [ ] [保号](Areas/Happa-TrFqK12QuRP3kDTQS3DMWF/tasks.md)
-- [ ] [NodeSub](Areas/Happa-TrFqK12QuRP3kDTQS3DMWF/tasks.md)
 - [ ] [vless+grcp+cdn](Areas/Happa-TrFqK12QuRP3kDTQS3DMWF/tasks.md)
 
-### 领域：Hziee（3）
+### 领域：Hziee（4）
 
-- [ ] [数分：习题3.3A    3，4](Areas/Hziee-WMwRGTSeeLSERyfdpvBHcu/tasks.md)
+- [ ] [线代:12月13日作业：P111：23；24；25（2）；31（1）；32；33；36.](Areas/Hziee-WMwRGTSeeLSERyfdpvBHcu/tasks.md)
+- [ ] [数分:3.3A 10（2，4）B全部另练习:7，9全部](Areas/Hziee-WMwRGTSeeLSERyfdpvBHcu/tasks.md)
 - [ ] [Pyhton题库](Areas/Hziee-WMwRGTSeeLSERyfdpvBHcu/tasks.md)
 - [ ] [ACM](Areas/Hziee-WMwRGTSeeLSERyfdpvBHcu/tasks.md)
 
@@ -28,9 +27,8 @@
 - [ ] [跑在cfWorker上的webdav](Areas/dev-B3ahDYbLpxJcQN9q7Bnrt8/tasks.md)
 - [ ] [微信聊天记录自动备份到notion](Areas/dev-B3ahDYbLpxJcQN9q7Bnrt8/tasks.md)
 
-### 领域：日常（3）
+### 领域：日常（2）
 
-- [ ] [餐巾纸](Areas/%E6%97%A5%E5%B8%B8-G9UJrWkkanR19c8tvokpza/tasks.md)
 - [ ] [大疆4G模块](Areas/%E6%97%A5%E5%B8%B8-G9UJrWkkanR19c8tvokpza/tasks.md)
 - [ ] [pixel1](Areas/%E6%97%A5%E5%B8%B8-G9UJrWkkanR19c8tvokpza/tasks.md)
 
@@ -38,6 +36,11 @@
 
 最近完成的 20 项任务，按完成时间从新到旧排列。
 
+- [x] [保号](Areas/Happa-TrFqK12QuRP3kDTQS3DMWF/%E5%B7%B2%E5%AE%8C%E6%88%90.md) · 完成于 2026-12-15 14:34:46 · Happa
+- [x] [感冒药](Areas/%E6%97%A5%E5%B8%B8-G9UJrWkkanR19c8tvokpza/%E5%B7%B2%E5%AE%8C%E6%88%90.md) · 完成于 2026-12-11 12:59:05 · 日常
+- [x] [餐巾纸](Areas/%E6%97%A5%E5%B8%B8-G9UJrWkkanR19c8tvokpza/%E5%B7%B2%E5%AE%8C%E6%88%90.md) · 完成于 2026-12-11 12:58:35 · 日常
+- [x] [数分：习题3.3A    3，4](Areas/Hziee-WMwRGTSeeLSERyfdpvBHcu/%E5%B7%B2%E5%AE%8C%E6%88%90.md) · 完成于 2026-12-10 23:03:27 · Hziee
+- [x] [NodeSub](Areas/Happa-TrFqK12QuRP3kDTQS3DMWF/%E5%B7%B2%E5%AE%8C%E6%88%90.md) · 完成于 2026-12-10 22:16:27 · Happa
 - [x] [冰箱](Areas/%E6%97%A5%E5%B8%B8-G9UJrWkkanR19c8tvokpza/%E5%B7%B2%E5%AE%8C%E6%88%90.md) · 完成于 2026-12-08 11:43:43 · 日常
 - [x] [线代：P109：2，3（1），4，11，13（2），14（2）](Areas/Hziee-WMwRGTSeeLSERyfdpvBHcu/%E5%B7%B2%E5%AE%8C%E6%88%90.md) · 完成于 2026-12-07 23:59:29 · Hziee
 - [x] [HappaNotes](Areas/Hziee-WMwRGTSeeLSERyfdpvBHcu/%E5%B7%B2%E5%AE%8C%E6%88%90.md) · 完成于 2026-12-06 17:37:26 · Hziee
@@ -53,8 +56,3 @@
 - [x] [WLOC](Areas/Happa-TrFqK12QuRP3kDTQS3DMWF/%E5%B7%B2%E5%AE%8C%E6%88%90.md) · 完成于 2026-11-21 11:51:33 · Happa
 - [x] [电磁炉](Areas/%E6%97%A5%E5%B8%B8-G9UJrWkkanR19c8tvokpza/%E5%B7%B2%E5%AE%8C%E6%88%90.md) · 完成于 2026-11-20 07:37:50 · 日常
 - [x] [洗保温杯](Areas/%E6%97%A5%E5%B8%B8-G9UJrWkkanR19c8tvokpza/%E5%B7%B2%E5%AE%8C%E6%88%90.md) · 完成于 2026-11-19 22:38:26 · 日常
-- [x] [围巾](Areas/%E6%97%A5%E5%B8%B8-G9UJrWkkanR19c8tvokpza/%E5%B7%B2%E5%AE%8C%E6%88%90.md) · 完成于 2026-11-19 22:38:25 · 日常
-- [x] [军事理论答题](Areas/Hziee-WMwRGTSeeLSERyfdpvBHcu/%E5%B7%B2%E5%AE%8C%E6%88%90.md) · 完成于 2026-11-19 20:41:22 · Hziee
-- [x] [数分:作业：习题2.4A 16（双），17，5，6](Areas/Hziee-WMwRGTSeeLSERyfdpvBHcu/%E5%B7%B2%E5%AE%8C%E6%88%90.md) · 完成于 2026-11-18 22:33:13 · Hziee
-- [x] [C语言](Areas/Hziee-WMwRGTSeeLSERyfdpvBHcu/%E5%B7%B2%E5%AE%8C%E6%88%90.md) · 完成于 2026-11-17 23:50:43 · Hziee
-- [x] [线代:53页：13，14（2），15（1），16，17，18。](Areas/Hziee-WMwRGTSeeLSERyfdpvBHcu/%E5%B7%B2%E5%AE%8C%E6%88%90.md) · 完成于 2026-11-17 17:15:38 · Hziee
